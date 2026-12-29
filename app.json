@@ -38,5 +38,10 @@
       "typedRoutes": true,
       "reactCompiler": true
     }
+    "web": {
+  "bundler": "metro",
+  "output": "static"
+}
+
   }
 }
