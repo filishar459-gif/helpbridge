@@ -197,6 +197,7 @@ export default function Index() {
         icon: "🫶",
         desc: "Find help and community resources.",
       },
+       
     ];
 
     return (
